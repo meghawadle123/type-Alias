@@ -1,0 +1,15 @@
+{
+  "name": "type_alias",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "tsc": "tsc app.ts -w"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.2"
+  }
+}
